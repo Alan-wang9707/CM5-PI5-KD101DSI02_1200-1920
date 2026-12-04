@@ -13,7 +13,7 @@ We provide industrial tft lcd and touch panel, and made a convert board to conne
 · Pull the latest Raspberry Pi source code in a virtual machine. \
 <img width="627" height="79" alt="image" src="https://github.com/user-attachments/assets/8dab5eae-6d12-4cfa-a586-497193d5bb1f" /> \
 · And git clone our driver and device tree and place them in the corresponding directory \
-<img width="761" height="44" alt="image" src="https://github.com/user-attachments/assets/b9a593f7-ea41-482d-b3ed-74e27fd0387f" />
+<img width="866" height="58" alt="image" src="https://github.com/user-attachments/assets/ed720525-fbad-48b4-8aa6-a0cf3a3c9205" />
 # Step 3：
 · Compile the kernel and device tree according to the official procedure to generate the corresponding .KO and .dtbo files.\
 详情请见：https://www.raspberrypi.com/documentation/computers/linux_kernel.html#kernel
@@ -25,7 +25,7 @@ We provide industrial tft lcd and touch panel, and made a convert board to conne
 · sudo depmod -a
 #  Step 6：
 · Simply modify your config.txt file and add the corresponding dtoverlay.\
-<img width="581" height="78" alt="image" src="https://github.com/user-attachments/assets/c7ce6748-dd2b-4f21-a166-2d3a51a7e159" />
+<img width="482" height="67" alt="image" src="https://github.com/user-attachments/assets/c292b061-a27f-4c6d-9499-adeb5d50236c" />
 
 #  PWM_Backlight :
 <img width="532" height="648" alt="image" src="https://github.com/user-attachments/assets/974c311a-633c-4413-8560-1573f5100479" />
